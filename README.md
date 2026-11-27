@@ -1,7 +1,7 @@
 # AlgorithmsVisualisators
 
 ## Структура
-
+```text
 AlgorithmsVisualisators
 │
 ├── vis_tree_traversals/
@@ -18,7 +18,7 @@ AlgorithmsVisualisators
     ├── floyd_core.py
     ├── floyd_desktop.py
     └── floyd_web.py
-
+```
 ## Требования
 
 - **Python 3.9+**
